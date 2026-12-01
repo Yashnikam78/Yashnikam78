@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-nikam-4430a7221)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:yashnikam784@gmail.com)
+[![Resume](https://img.shields.io/badge/-Resume-1F5FA8?style=flat-square)](https://drive.google.com/file/d/1eHcgMHKC6HdJga71wtjkXhmiMYz2zjtB/view?usp=sharing)
 
 <br>
 

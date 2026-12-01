@@ -2,7 +2,7 @@
 
 **Java & Spring Boot Developer** building backend systems methodically — with an eye for what breaks at scale.
 
-📍 Mumbai, Maharashtra, India · 🎓 Computer Engineering, graduating 2026 · 🎯 Open to SDE / Backend Developer roles
+📍 Mumbai, Maharashtra, India · 🎓 Computer Engineering graduate (2026) · 🎯 Open to Java Backend Developer and Software Engineer roles
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-nikam-4430a7221)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:yashnikam784@gmail.com)
@@ -12,7 +12,7 @@
 
 ## What I work with
 
-| | |
+| Area | Skills |
 |---|---|
 | **Languages** | ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
 | **Backend** | ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Spring Security](https://img.shields.io/badge/-Spring%20Security-6DB33F?style=flat-square&logo=spring-security&logoColor=white) ![REST APIs](https://img.shields.io/badge/-REST%20APIs-005571?style=flat-square) |
@@ -27,14 +27,11 @@
 
 ## Projects
 
-**[SpringEcom](https://github.com/Yashnikam78/SpringEcom)**
-A Spring Boot REST API for an e-commerce platform — JWT-secured authentication, product catalog, cart, and order management, backed by PostgreSQL.
+**[SpringEcom](https://github.com/Yashnikam78/SpringEcom)** — A Spring Boot REST API for an e-commerce platform with JWT-secured authentication, product catalog, cart and order management, backed by PostgreSQL.
 
-**[quiz-microservices](https://github.com/Yashnikam78/quiz-microservices)**
-A quiz application built as independent Spring Boot microservices using Netflix Eureka for service discovery and OpenFeign for inter-service communication, each service with its own PostgreSQL database.
+**[quiz-microservices](https://github.com/Yashnikam78/quiz-microservices)** — A quiz application built as independent Spring Boot microservices using Netflix Eureka for service discovery and OpenFeign for inter-service communication, each with its own PostgreSQL database.
 
-**[MiniRedis](https://github.com/Yashnikam78/MiniRedis)**
-A multithreaded in-memory key-value store in Java using TCP sockets, ExecutorService and ConcurrentHashMap, with TTL expiration and JUnit tests.
+**[MiniRedis](https://github.com/Yashnikam78/MiniRedis)** — A multithreaded in-memory key-value store in Java using TCP sockets, ExecutorService and ConcurrentHashMap, with TTL expiration and JUnit tests.
 
 <br>
 
@@ -44,12 +41,6 @@ A multithreaded in-memory key-value store in Java using TCP sockets, ExecutorSer
 - Building REST APIs that are reliable, well-documented, and scalable
 - Strengthening Data Structures & Algorithms through consistent practice
 - Building on Kafka basics and microservices patterns
-
-<br>
-
-## GitHub Stats
-
-<img src="https://github-stats-extended.vercel.app/api?username=Yashnikam78&show_icons=true&theme=dark&hide_border=true" height="165" />
 
 <br>
 

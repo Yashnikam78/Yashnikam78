@@ -19,7 +19,7 @@
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
 | **Frontend** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) |
 | **Foundations** | ![DSA](https://img.shields.io/badge/-Data%20Structures%20%26%20Algorithms-333333?style=flat-square) |
-| **Learning now** | ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) Microservices, distributed systems |
+| **Messaging** | ![Kafka](https://img.shields.io/badge/-Kafka%20(basics)-231F20?style=flat-square&logo=apachekafka&logoColor=white) |
 | **Tools** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
 
 <br>
@@ -39,7 +39,7 @@ A quiz application built as independent Spring Boot microservices using Netflix 
 - Writing clean, maintainable Java with solid OOP design
 - Building REST APIs that are reliable, well-documented, and scalable
 - Strengthening Data Structures & Algorithms through consistent practice
-- Learning Kafka and microservices patterns beyond the basics
+- Building on Kafka basics and microservices patterns
 
 <br>
 
